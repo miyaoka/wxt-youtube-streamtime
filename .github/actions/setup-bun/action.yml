@@ -4,7 +4,7 @@ runs:
   using: "composite"
   steps:
     # mise経由でBunの適切なバージョンをセットアップ
-    - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5
+    - uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5
     # Bunの依存関係キャッシュで高速化
     - name: Cache Bun dependencies
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
